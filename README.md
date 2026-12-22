@@ -10,11 +10,15 @@
 
 <p align="left">
 
-🎓 Estudiante En el instituto tecnológico de las Américas (ITLA), en búsqueda de desafíos para poner en práctica mis conocimientos
+Profesional de Tecnologías de la Información, egresado del Instituto Tecnológico de Las Américas (ITLA), con experiencia práctica en soporte técnico, desarrollo de software, administración de sistemas y automatización de procesos empresariales.
 
-💻 Con Responsabilidad, Aptitudes de mejora y crecimiento, comunicación y trabajo en equipo, para poder desarrollar y/o trabajar e innovar en ideas planteadas
+Me apasiona diseñar e implementar soluciones tecnológicas que optimicen operaciones, integren sistemas y contribuyan a la transformación digital de las organizaciones.
 
-📝 roles en el ámbito: desarrollador. ☺️
+Cuento con conocimientos en desarrollo de aplicaciones utilizando C#, .NET, JavaScript, SQL Server y MySQL, así como en integración de APIs, automatización de flujos de trabajo con n8n y administración de infraestructura tecnológica.
+
+Actualmente, estoy ampliando mis conocimientos en inteligencia artificial, agentes autónomos, ciberseguridad, computación en la nube y análisis de datos, explorando tecnologías como Microsoft Copilot Studio, Ollama, AWS y ClickHouse.
+
+Me caracterizo por mi curiosidad tecnológica, capacidad de aprendizaje continuo y enfoque en la resolución de problemas, buscando transformar necesidades empresariales en soluciones prácticas, eficientes y escalables.
 
 📫 Contacto: **dicloeliam315@gmail.com**
 <!--Intro end-->
